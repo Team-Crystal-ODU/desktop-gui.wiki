@@ -1,24 +1,24 @@
 ## I. Introduction
 
-* Welcome message
+1. Welcome message
 
 ## II. Getting Started
 
-* User account creation
-* User login
-* Setting up your profile
-* Connecting devices
+1. User account creation
+2. User login
+3. Setting up your profile
+4. Connecting devices
 
 ## III. Energy Usage Tracking
 
-* Overview of the feature
-* Viewing your energy usage
+1. Overview of the feature
+2. Viewing your energy usage
 
 ## IV. Using the Application
 
-* Navigating the application interface
+1. Navigating the application interface
 
 ## V. Glossary
 
-* Definitions of common terms used in the application
+1. Definitions of common terms used in the application
 
