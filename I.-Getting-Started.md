@@ -6,7 +6,7 @@
 To create a user account in the World Space application, follow these steps:
 
 1. Open the application on your device.
-2. Click on the 'Don't have an account? Register here.' link at the bottom of the login form.
+2. Click on the 'Don't have an account? Register here.' link at the bottom of the login form below.
 3. Enter a username of your choosing and strong unique password.
 4. Re-enter your password to confirm
 5. Click on the 'Sign Up' button to complete the registration process.
