@@ -21,3 +21,4 @@ IV. Using the Application
 V. Glossary
 
 * Definitions of common terms used in the application
+
