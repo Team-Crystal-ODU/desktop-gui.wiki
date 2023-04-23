@@ -7,6 +7,7 @@ II. Getting Started
 
 * User account creation
 * Setting up your profile
+* User login
 * Connecting devices
 
 III. Energy Usage Tracking
