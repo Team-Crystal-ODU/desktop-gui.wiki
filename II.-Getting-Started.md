@@ -12,13 +12,7 @@ To create a user account in the World Space application, follow these steps:
 4. Click on the "Sign Up" button to complete the registration process.
 
 After completing registration, you will be redirected to the World Space application dashboard and can start using all of its features. 
-
-## 2. Setting up your profile
-
-<img width="1600" alt="Screenshot 2023-04-16 at 11 09 41 PM" src="https://user-images.githubusercontent.com/76723573/233838866-9751a65b-65a4-43ba-936c-5604fe48b1c1.png">
-
-
-## 3. User Login
+## 2. User Login
 
 <img width="1598" alt="Screenshot 2023-04-05 at 12 43 29 AM" src="https://user-images.githubusercontent.com/76723573/233839673-7a87912f-d526-473b-864f-59b85b08396e.png">
 <br/><br/>
@@ -29,8 +23,14 @@ To access your account and begin using the app, as a registered user, please fol
 2. Enter the username and password associated with your account.
 3. Click on the "Log In" button.
 
-If you've entered the correct credentials, you will be directed to your dashboard where you can view your energy usage data and other information related to your environmental impact.
+If you've entered the correct credentials, you will be directed to your dashboard where you can view your energy usage data and other information related to your environmental impact. 
 
+## 3. Setting up your profile
+
+<img width="1600" alt="Screenshot 2023-04-16 at 11 09 41 PM" src="https://user-images.githubusercontent.com/76723573/233838866-9751a65b-65a4-43ba-936c-5604fe48b1c1.png">
+<br/><br/>
+
+1. Follow steps 1-3 of User Login to access the World Space dashboard
 
 ## 4. Connecting Devices
 
