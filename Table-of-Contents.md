@@ -14,7 +14,7 @@
 1. Overview of features
 2. Viewing your energy usage
 
-## IV. Glossary
+## IV. Glossary and Definitions
 
 1. Definitions of common terms used in the application
 
