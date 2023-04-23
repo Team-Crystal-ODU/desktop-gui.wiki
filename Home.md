@@ -17,8 +17,7 @@
 3. Setting up your profile
 
 ### II. Energy Usage Tracking
-1. Feature overview
-2. Viewing your energy usage
+1. Consumption overview
 
 ### III. Glossary & Definitions
 1. Definitions of common terms and acronyms used in the application
