@@ -7,7 +7,10 @@ This energy usage tracking feature allows you to monitor your CO<sub>2</sub> con
 
 
 ### Components
-* Readout
-* Driven Equivalent
-* Watt Hours
-* Daily Energy Usage (Chart)
+* Readout  <br>
+Displays your total consumption of CO<sub>2</sub> in pounds
+* Driven Equivalent  <br>
+Displays your total consumption of CO<sub>2</sub> converted into miles driven
+* Watt Hours  <br>
+Displays your total consumption of electricity in watt-hours
+* Daily Energy Usage (Chart)  <br>
