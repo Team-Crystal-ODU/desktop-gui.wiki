@@ -1,6 +1,7 @@
 ## User Account Creation
 
-<img width="1650" alt="Screenshot 2023-04-05 at 12 43 50 AM" src="https://user-images.githubusercontent.com/76723573/233817626-31983803-34b9-4032-92f0-2d068eab1415.png">
+<img width="1601" alt="Screenshot 2023-04-05 at 12 43 50 AM" src="https://user-images.githubusercontent.com/76723573/233839081-b5d4d2d5-2ecb-4aea-8460-fcdc7fa9ad1e.png">
+<br/><br/>
 
 To create a user account in the World Space application, follow these steps:
 
