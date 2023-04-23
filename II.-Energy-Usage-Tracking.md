@@ -7,3 +7,7 @@ This energy usage tracking feature allows you to monitor your CO<sub>2</sub> con
 
 
 ### Components
+* Readout
+* Driven Equivalent
+* Watt Hours
+* Daily Energy Usage (Chart)
