@@ -30,7 +30,7 @@ If you've entered the correct credentials, you will be directed to your dashboar
 <img width="1600" alt="Screenshot 2023-04-16 at 11 09 41 PM" src="https://user-images.githubusercontent.com/76723573/233838866-9751a65b-65a4-43ba-936c-5604fe48b1c1.png">
 <br/><br/>
 
-1. Follow steps 1-3 from **User Login** instructions above to access the World Space dashboard.
+1. Follow steps 1-3 from **User Login** above to access the World Space dashboard.
 2. Click on the down caret (v) character in the top right corner of the navigation bar.
 3. A dropdown menu will appear. Select 'My Profile.'
 4. Fill in all input fields following steps 3-4 from **User Account Creation**.
