@@ -1,12 +1,11 @@
 ## 1. User Account Creation
 
-<img width="1601" alt="Screenshot 2023-04-05 at 12 43 50 AM" src="https://user-images.githubusercontent.com/76723573/233839081-b5d4d2d5-2ecb-4aea-8460-fcdc7fa9ad1e.png">
-<br/><br/>
+<img width="1601" alt="Screenshot 2023-04-05 at 12 43 50 AM" src="https://user-images.githubusercontent.com/76723573/233862310-d62949f3-7c65-4318-bede-a4c56c000724.png">
 
 To create a user account in the World Space application, follow these steps:
 
 1. Open the application on your device.
-2. Click on the 'Don't have an account? Register here.' link at the bottom of the login form below.
+2. Click on the 'Don't have an account? Register here.' link (2) at the bottom of the login form below.
 3. Enter a username of your choosing and strong unique password.
 4. Re-enter your password to confirm
 5. Click on the 'Sign Up' button to complete the registration process.
@@ -14,14 +13,14 @@ To create a user account in the World Space application, follow these steps:
 After completing registration, you will be redirected to the World Space application dashboard and can start using all of its features. 
 ## 2. User Login
 
-<img width="1598" alt="Screenshot 2023-04-05 at 12 43 29 AM" src="https://user-images.githubusercontent.com/76723573/233839673-7a87912f-d526-473b-864f-59b85b08396e.png">
-<br/><br/>
+<img width="1598" alt="Screenshot 2023-04-05 at 12 43 29 AM" src="https://user-images.githubusercontent.com/76723573/233862452-d0f81cb7-3bda-4c57-82d6-357e9bb47b31.png">
 
 To access your account and begin using the app, as a registered user, please follow these login instructions:
 
 1. Open the World Space application on your device.
-2. Enter the username and password associated with your account.
-3. Click on the 'Log In' button.
+2. If you have mistakenly navigated to the register form, click 'Already have an account? Login here.' (2) on the bottom of the register form to be redirected to the login form.
+3. Enter the username and password associated with your account.
+4. Click on the 'Log In' button.
 
 If you've entered the correct credentials, you will be directed to your dashboard where you can view your energy usage data and other information related to your environmental impact. 
 
