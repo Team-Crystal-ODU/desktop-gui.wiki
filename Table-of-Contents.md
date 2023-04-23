@@ -11,14 +11,10 @@
 
 ## III. Energy Usage Tracking
 
-1. Overview of the feature
+1. Overview of features
 2. Viewing your energy usage
 
-## IV. Using the Application
-
-1. Navigating the application interface
-
-## V. Glossary
+## IV. Glossary
 
 1. Definitions of common terms used in the application
 
