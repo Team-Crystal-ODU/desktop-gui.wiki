@@ -18,3 +18,7 @@ Displays your total consumption of electricity in watt-hours  <br>
 
 _Daily Energy Usage_ (5)  <br> 
 Displays your consumption of electricity for the last 5 days. This display provides hourly data
+
+## 2. Ecosystem Health
+## 3. Recently Played
+## 4. PC Wattage Consumption
