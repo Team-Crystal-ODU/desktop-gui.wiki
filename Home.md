@@ -15,7 +15,6 @@
 * User account creation
 * User login
 * Setting up your profile
-* Connecting devices
 
 ### II. Energy Usage Tracking
 * Overview of features
