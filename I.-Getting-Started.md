@@ -18,7 +18,7 @@ After completing registration, you will be redirected to the World Space applica
 To access your account and begin using the app, as a registered user, please follow these login instructions:
 
 1. Open the World Space application on your device.
-2. If you have mistakenly navigated to the register form, click 'Already have an account? Login here.' (2) on the bottom of the register form to be redirected to the login form.
+2. If you have mistakenly navigated to the register form, click 'Already have an account? Login here.' (1) on the bottom of the register form to be redirected to the login form.
 3. Enter the username and password associated with your account.
 4. Click on the 'Log In' button.
 
