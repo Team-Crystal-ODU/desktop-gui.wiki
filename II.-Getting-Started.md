@@ -20,7 +20,8 @@ After completing registration, you will be redirected to the World Space applica
 
 ## User Login
 
-<img width="1630" alt="Screenshot 2023-04-05 at 12 43 29 AM" src="https://user-images.githubusercontent.com/76723573/233836352-4ff5f61b-c6bb-4c5a-87c4-927844b3b4fb.png">
+<img width="1598" alt="Screenshot 2023-04-05 at 12 43 29 AM" src="https://user-images.githubusercontent.com/76723573/233839673-7a87912f-d526-473b-864f-59b85b08396e.png">
+<br/><br/>
 
 To access your account and begin using the app, as a registered user, please follow these login instructions:
 
