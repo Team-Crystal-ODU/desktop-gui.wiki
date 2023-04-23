@@ -1,9 +1,9 @@
-I. Introduction
+## I. Introduction
 
-* Welcome message
+### Welcome message
 * Purpose of the application
 
-II. Getting Started
+## II. Getting Started
 
 * User account creation
 * Setting up your profile
