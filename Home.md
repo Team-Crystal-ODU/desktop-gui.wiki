@@ -17,7 +17,7 @@
 3. Setting up your profile
 
 ### II. Energy Usage Tracking
-1. Overview of features
+1. Feature overview
 2. Viewing your energy usage
 
 ### III. Glossary & Definitions
