@@ -1,4 +1,4 @@
-**Authors:** Ashley Borum
+**Author:** Ashley Borum
 
 Welcome to the World Space GUI user manual! World Space is an eco-feedback application designed to help you track your environmental impact and make more sustainable choices. This user manual will guide you through...
 
