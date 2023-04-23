@@ -1,6 +1,6 @@
 ## User Account Creation
 
-<img width="1200" alt="Screenshot 2023-04-05 at 12 43 50 AM" src="https://user-images.githubusercontent.com/76723573/233817626-31983803-34b9-4032-92f0-2d068eab1415.png">
+<img width="1650" alt="Screenshot 2023-04-05 at 12 43 50 AM" src="https://user-images.githubusercontent.com/76723573/233817626-31983803-34b9-4032-92f0-2d068eab1415.png">
 
 To create a user account in the World Space application, follow these steps:
 
@@ -13,9 +13,13 @@ To create a user account in the World Space application, follow these steps:
 After completing registration, you will be redirected to the World Space application dashboard and can start using all of its features. 
 
 ## Setting up your profile
+
+<img width="1600" alt="Screenshot 2023-04-16 at 11 09 41 PM" src="https://user-images.githubusercontent.com/76723573/233838866-9751a65b-65a4-43ba-936c-5604fe48b1c1.png">
+
+
 ## User Login
 
-<img width="1680" alt="Screenshot 2023-04-05 at 12 43 29 AM" src="https://user-images.githubusercontent.com/76723573/233836352-4ff5f61b-c6bb-4c5a-87c4-927844b3b4fb.png">
+<img width="1630" alt="Screenshot 2023-04-05 at 12 43 29 AM" src="https://user-images.githubusercontent.com/76723573/233836352-4ff5f61b-c6bb-4c5a-87c4-927844b3b4fb.png">
 
 To access your account and begin using the app, as a registered user, please follow these login instructions:
 
