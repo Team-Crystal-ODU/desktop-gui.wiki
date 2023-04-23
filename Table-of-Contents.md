@@ -1,6 +1,7 @@
 ## I. Introduction
 
 ### Welcome message
+* Welcome message
 ### Purpose of the application
 
 ## II. Getting Started
