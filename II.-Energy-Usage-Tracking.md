@@ -20,5 +20,15 @@ _Daily Energy Usage_ (5)  <br>
 Displays your consumption of electricity for the last 5 days. This display provides hourly data
 
 ## 2. Ecosystem Health
+
+<img width="1600" alt="Screenshot 2023-04-23 at 4 17 45 PM" src="https://user-images.githubusercontent.com/76723573/233864225-75445ada-57e8-4e7f-bea0-791b0e861e1e.png">
+
 ## 3. Recently Played
+
+<img width="1601" alt="Screenshot 2023-04-23 at 4 19 37 PM" src="https://user-images.githubusercontent.com/76723573/233864137-f26cc1d1-700d-49dc-921d-250ba88488ae.png">
+
 ## 4. PC Wattage Consumption
+
+<img width="1599" alt="Screenshot 2023-04-23 at 4 20 38 PM" src="https://user-images.githubusercontent.com/76723573/233864184-70919b99-9139-4628-9302-00941c922ece.png">
+
+
