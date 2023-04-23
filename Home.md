@@ -12,5 +12,14 @@
 ## 2. Table of Contents 
 
 ### I. Getting Started
+* User account creation
+* User login
+* Setting up your profile
+* Connecting devices
+
 ### II. Energy Usage Tracking
-### III. Glossary and Definitions
+* Overview of features
+* Viewing your energy usage
+
+### III. Glossary & Definitions
+* Definitions of common terms and acronyms used in the application
