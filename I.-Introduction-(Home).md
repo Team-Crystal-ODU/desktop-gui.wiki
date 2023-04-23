@@ -1,6 +1,6 @@
 **Author:** Ashley Borum
 
-## Welcome Message 
+## 1. Welcome Message 
 
 Welcome to the user manual for the World Space GUI application! We are excited to have you on board as a user and hope that our application helps you to make a positive impact on the environment.
 
