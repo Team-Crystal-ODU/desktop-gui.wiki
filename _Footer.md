@@ -1,1 +1,1 @@
-CS 411W  I  Team Crystal
+<p style="text-align: center;">CS 411W  I  Team Crystal</p>
