@@ -23,6 +23,9 @@ Displays your consumption of electricity for the last 5 days. This display provi
 
 <img width="1600" alt="Screenshot 2023-04-23 at 4 17 45 PM" src="https://user-images.githubusercontent.com/76723573/233864225-75445ada-57e8-4e7f-bea0-791b0e861e1e.png">
 
+### Understanding the GUI gamification element 
+The World Space Application GUI allows you to view the health of your game world. 
+
 ## 3. Recently Played
 
 <img width="1601" alt="Screenshot 2023-04-23 at 4 19 37 PM" src="https://user-images.githubusercontent.com/76723573/233864137-f26cc1d1-700d-49dc-921d-250ba88488ae.png">
