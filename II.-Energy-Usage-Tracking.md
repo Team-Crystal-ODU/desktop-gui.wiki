@@ -24,14 +24,18 @@ Displays your consumption of electricity for the last 5 days. This display provi
 <img width="1600" alt="Screenshot 2023-04-23 at 4 17 45 PM" src="https://user-images.githubusercontent.com/76723573/233864225-75445ada-57e8-4e7f-bea0-791b0e861e1e.png">
 
 ### Understanding the GUI gamification element 
-The World Space Application GUI allows you to view the health of your game world. 
+The World Space Application GUI allows you to view the health of your game world which is updated hourly and displayed as a ppm reading. You can improve the health of your game world and lower your ppm score by reducing the amount of CO<sub>2<sub> you produce through energy consumption.
 
 ## 3. Recently Played
 
 <img width="1601" alt="Screenshot 2023-04-23 at 4 19 37 PM" src="https://user-images.githubusercontent.com/76723573/233864137-f26cc1d1-700d-49dc-921d-250ba88488ae.png">
 
+This component shows the game you have most recently played in order to help you determine which games consume the most energy.
+
 ## 4. PC Wattage Consumption
 
 <img width="1599" alt="Screenshot 2023-04-23 at 4 20 38 PM" src="https://user-images.githubusercontent.com/76723573/233864184-70919b99-9139-4628-9302-00941c922ece.png">
+
+This component displays the energy being consumed by your pc's cpu and gpu. The readout is updated hourly.
 
 
