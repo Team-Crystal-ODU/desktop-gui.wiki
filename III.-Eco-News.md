@@ -1,5 +1,5 @@
 ### What is the Eco-News?
-The implementation of the Eco-News, allows 
+The implementation of the Eco-News conveys the current climate situations that our planet is currently facing, thus promotes an eco-computing and eco-saving lifestyle. 
 
 <img width="1599" alt="Screenshot 2023-04-23 at 4 23 07 PM" src="https://user-images.githubusercontent.com/76723573/234112741-8c62a15a-ff26-453f-a337-ef3e39729729.png">
 
