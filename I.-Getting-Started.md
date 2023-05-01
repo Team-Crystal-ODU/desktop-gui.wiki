@@ -40,3 +40,7 @@ If you've entered the correct credentials, you will be directed to your dashboar
 4. Fill in all input fields following steps 3-4 from **User Account Creation**.
 5. If you want to change your profile picture, click on the 'Browse' button, navigate to your preferred image on your local device, and select it.
 6. Click on the 'Update' button to apply the changes. 
+
+## 4. Navigating the App
+
+Once you have **logged in**, 
