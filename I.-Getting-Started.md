@@ -1,3 +1,7 @@
+## Preface
+
+Once the application is launched, you will be automatically redirected to the login in page, and if you have no existing account, then follow the steps below. 
+
 ## 1. User Account Creation
 
 <img width="1601" alt="Screenshot 2023-04-05 at 12 43 50 AM" src="https://user-images.githubusercontent.com/76723573/233862310-d62949f3-7c65-4318-bede-a4c56c000724.png">
@@ -11,6 +15,7 @@ To create a user account in the World Space application, follow these steps:
 5. Click on the 'Sign Up' button to complete the registration process.
 
 After completing registration, you will be redirected to the World Space application dashboard and can start using all of its features. 
+
 ## 2. User Login
 
 <img width="1598" alt="Screenshot 2023-04-05 at 12 43 29 AM" src="https://user-images.githubusercontent.com/76723573/233862452-d0f81cb7-3bda-4c57-82d6-357e9bb47b31.png">
