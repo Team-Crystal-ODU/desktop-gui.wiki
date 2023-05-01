@@ -16,6 +16,7 @@
 1. User account creation
 2. User login
 3. Setting up your profile
+4. Navigating the Application
 
 ### II. Energy Usage Tracking
 1. Consumption overview
