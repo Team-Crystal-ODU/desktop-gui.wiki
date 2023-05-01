@@ -20,6 +20,9 @@
 
 ### II. Energy Usage Tracking
 1. Consumption overview
+2. Ecosystem Health
+3. Recently Played
+4. PC Wattage Consumption
 
 ### III. Eco-News
 1. What is the Eco-News?
