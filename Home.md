@@ -12,6 +12,7 @@
 ## 2. Table of Contents 
 
 ### I. Getting Started
+Preface
 1. User account creation
 2. User login
 3. Setting up your profile
