@@ -43,4 +43,4 @@ If you've entered the correct credentials, you will be directed to your dashboar
 
 ## 4. Navigating the App
 
-Once you have **logged in**, 
+Once you have **logged in**, you will be redirected to the **Home Page** or the main **Dashboard** of the app. Within the dashboard, the user is able to navigate through the data collected as well as the eco-news. Most of the important information can be located in the home page. 
