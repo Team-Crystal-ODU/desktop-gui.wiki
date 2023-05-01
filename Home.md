@@ -20,5 +20,7 @@
 ### II. Energy Usage Tracking
 1. Consumption overview
 
-### III. Glossary & Definitions
+### III. Eco-News
+
+### IV. Glossary & Definitions
 1. Definitions of common terms and acronyms used in the application
