@@ -32,7 +32,7 @@ _Note: The status of this mini world, will reflect the real game, and so if this
 
 <img width="1601" alt="Screenshot 2023-04-23 at 4 19 37 PM" src="https://user-images.githubusercontent.com/76723573/233864137-f26cc1d1-700d-49dc-921d-250ba88488ae.png">
 
-This component shows the game you have most recently played in order to help you determine which games consume the most energy.
+This component shows the game you have most recently played in order to help you determine which games consume the most energy. It will also contain history of all the games played and how energy taxing each games can be.
 
 ## 4. PC Wattage Consumption
 
