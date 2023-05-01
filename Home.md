@@ -21,6 +21,8 @@
 1. Consumption overview
 
 ### III. Eco-News
+-- What is the Eco-News?
+-- How to navigate the News?
 
 ### IV. Glossary & Definitions
 1. Definitions of common terms and acronyms used in the application
