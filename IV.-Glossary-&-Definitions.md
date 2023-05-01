@@ -7,6 +7,7 @@ Carbon intensity | measures the amount of greenhouse gas emitted per unit of ele
 Carbon Offset | an action intended to compensate for the emission of carbon dioxide into the atmosphere as a result of industrial or other human activity
 Central Processing Unit | component of a computer system that controls the interpretation and execution of instructions
 Eco-feedback | feedback on individual or group behaviors with a goal of reducing environmental impact
+Eco-News | parsed from an RSS Feed that shows current environmental issues that needs to be looked at. 
 Ecosystem | a biological community of interacting organisms and their physical environment
 Emissions | the production and discharge of gas or radiation
 Energy Mix | how final energy consumption in a given geographical region breaks down by primary energy source
