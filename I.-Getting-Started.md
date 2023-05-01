@@ -44,3 +44,5 @@ If you've entered the correct credentials, you will be directed to your dashboar
 ## 4. Navigating the App
 
 Once you have **logged in**, you will be redirected to the **Home Page** or the main **Dashboard** of the app. Within the dashboard, the user is able to navigate through the data collected from the person's personal computer and the grid, as well as the eco-news. Most of the important information can be located in the home page. 
+
+For a more detailed breakdown of what the home page looks like, please [click here](https://github.com/Team-Crystal-ODU/desktop-gui/wiki/II.-Energy-Usage-Tracking#1-consumption-overview), or check out section 2. 
