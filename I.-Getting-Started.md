@@ -1,6 +1,6 @@
 ## Preface
 
-Once the application is launched, you will be automatically redirected to the login in page, and if you have no existing account, then follow the steps below. 
+Once the application is launched, you will be automatically redirected to the login in page where you would just need to enter your credentials, and if you have no existing account, then follow the steps below. 
 
 ## 1. User Account Creation
 
@@ -46,3 +46,10 @@ If you've entered the correct credentials, you will be directed to your dashboar
 Once you have **logged in**, you will be redirected to the **Home Page** or the main **Dashboard** of the app. Within the dashboard, the user is able to navigate through the data collected from the person's personal computer and the grid, as well as the eco-news by scrolling up and/or down. Most of the important information can be located in the home page. 
 
 _For a more detailed breakdown of what the home page looks like, please [click here](https://github.com/Team-Crystal-ODU/desktop-gui/wiki/II.-Energy-Usage-Tracking#1-consumption-overview), or navigate to section 2, **Energy Usage Tracking**._
+
+
+##5. Logging Out
+If you want to log out, just follow these simple steps:
+1. Follow steps 1-3 from **User Login** above to access the World Space dashboard.
+2. Click on the down caret (v) character in the top right corner of the navigation bar.
+3. A dropdown menu will appear. Select 'Log Out'.
