@@ -49,7 +49,7 @@ _For a more detailed breakdown of what the home page looks like, please [click h
 
 
 ## 5. Logging Out
-<img width="1600" alt="Screenshot 2023-04-16 at 11 09 41 PM" src="https://user-images.githubusercontent.com/76723573/233838866-9751a65b-65a4-43ba-936c-5604fe48b1c1.png">
+<img width="1600" alt="Screenshot" src="https://user-images.githubusercontent.com/91899119/235570887-aa1e7504-27ed-46e6-a621-50106f6e5a19.png">
 <br/><br/>
 
 If you want to log out, just follow these simple steps:
