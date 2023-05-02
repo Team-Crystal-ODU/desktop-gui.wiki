@@ -26,7 +26,7 @@ Displays your consumption of electricity for the last 5 days. This display provi
 ### Understanding the GUI gamification element 
 The World Space Application GUI allows you to view the health of your game world which is updated hourly and displayed as a ppm reading. You can improve the health of your game world and lower your ppm score by reducing the amount of CO<sub>2</sub> you produce through energy consumption in your computer. 
 
-_Note: The status of this mini world, will reflect the real game, and so if this world has a high ppm score, then the unity game will also reflect the same status._ 
+_Note: The status of this element, will reflect the real game, and so if this element has a high ppm score, then the unity game will also reflect the same status._ 
 
 ## 3. Recently Played
 
