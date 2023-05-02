@@ -48,7 +48,7 @@ Once you have **logged in**, you will be redirected to the **Home Page** or the 
 _For a more detailed breakdown of what the home page looks like, please [click here](https://github.com/Team-Crystal-ODU/desktop-gui/wiki/II.-Energy-Usage-Tracking#1-consumption-overview), or navigate to section 2, **Energy Usage Tracking**._
 
 
-##5. Logging Out
+## 5. Logging Out
 If you want to log out, just follow these simple steps:
 1. Follow steps 1-3 from **User Login** above to access the World Space dashboard.
 2. Click on the down caret (v) character in the top right corner of the navigation bar.
